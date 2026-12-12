@@ -34,7 +34,7 @@ Even though she is technically skilled and have experience in this, she often st
 
 ## Wireframes
 
-🎨 [View the full design in Figma](https://www.figma.com/design/dKIG3Ys5QS6UGDXPQf5lmo/Untitled?node-id=43-2303&t=d44rIM2PBaxBmZoo-1)
+[View the full design in Figma](https://www.figma.com/design/dKIG3Ys5QS6UGDXPQf5lmo/Untitled?node-id=43-2303&t=d44rIM2PBaxBmZoo-1)
 
 ### 1. Security Overview
 
@@ -54,7 +54,7 @@ Explains why a finding is dangerous and what the best fix is.
 
 [![Attack Path Investigation](attack_path.png)]
 
-#### 🖱️ Click flow
+####  Click flow
 
 | When the user clicks | What opens |
 |---|---|
@@ -62,4 +62,3 @@ Explains why a finding is dangerous and what the best fix is.
 | **Critical Findings (18)** | **Findings Explorer** with filters pre-applied: Critical, Prod, Internet-exposed |
 | A finding in that list | **Attack Path Investigation** for that finding |
 
-**Why:** each number on the Overview is a shortcut, so a user can go from "something is wrong" to the exact list of issues in one click, without rebuilding filters.
