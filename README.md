@@ -59,7 +59,7 @@ Explains why a finding is dangerous and what the best fix is.
 | When the user clicks | What opens |
 |---|---|
 | **Active Findings (286)** | **Findings Explorer** with all open findings, no filters applied |
-| **Critical Findings (18)** | **Findings Explorer** with filters pre-applied: Critical, Prod, Internet-exposed |
+| **Critical Findings (18)** | **Findings Explorer** with filters pre applied: Critical |
 | A finding in that list | **Attack Path Investigation** for that finding |
 
 ## Documents
