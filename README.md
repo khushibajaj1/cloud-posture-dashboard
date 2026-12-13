@@ -62,3 +62,6 @@ Explains why a finding is dangerous and what the best fix is.
 | **Critical Findings (18)** | **Findings Explorer** with filters pre-applied: Critical, Prod, Internet-exposed |
 | A finding in that list | **Attack Path Investigation** for that finding |
 
+## Documents
+- [Write-up:](writeup.pdf)
+- [Development Action Items)](Development%20Action%20items.pdf)
